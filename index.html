@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل شركات الطيران | الشرق الأوسط</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06090f;--card:#0d1420;--card2:#111b2b;--line:#1b2a40;--txt:#e8f1fb;--mute:#8aa0ba;--acc:#2ec4f1;--acc2:#7be0ff;--ok:#34d399;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef6fc;--card:#fff;--card2:#f3f9fe;--line:#cfe3f3;--txt:#0b1c2c;--mute:#51697f;--acc:#0891c7;--acc2:#0b6e99;--ok:#059669}}
+:root[data-theme="light"]{--bg:#eef6fc;--card:#fff;--card2:#f3f9fe;--line:#cfe3f3;--txt:#0b1c2c;--mute:#51697f;--acc:#0891c7;--acc2:#0b6e99;--ok:#059669}
+:root[data-theme="dark"]{--bg:#06090f;--card:#0d1420;--card2:#111b2b;--line:#1b2a40;--txt:#e8f1fb;--mute:#8aa0ba;--acc:#2ec4f1;--acc2:#7be0ff;--ok:#34d399}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 400px at 85% -10%,rgba(46,196,241,.16),transparent),var(--bg);color:var(--txt);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:58px}
+.logo{font-weight:800;font-size:18px;color:var(--acc)}
+nav .sp{flex:1}
+.tg{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:6px 10px;cursor:pointer;font:inherit}
+header.hero{position:relative;overflow:hidden;isolation:isolate;padding:56px 0 20px}
+.hero::before,.hero::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1;animation:float 9s ease-in-out infinite}
+.hero::before{background:var(--acc);top:-80px;left:-60px}.hero::after{background:#8b5cf6;bottom:-120px;right:10%;animation-delay:-4s}
+@keyframes float{50%{transform:translate(30px,40px) scale(1.15)}}
+.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 10px;font-weight:800;line-height:1.3}
+.hero h1 span{color:var(--acc);text-shadow:0 0 28px rgba(46,196,241,.45)}
+.hero p{color:var(--mute);max-width:620px;margin:0 0 20px}
+.sb{display:flex;gap:8px;max-width:620px}
+.sb input{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:11px 16px;font:inherit;outline:0}
+.sb input:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(46,196,241,.18)}
+.sb button{background:var(--acc);color:#04121a;border:0;border-radius:12px;padding:8px 22px;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 0 22px rgba(46,196,241,.35)}
+.stat{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--acc)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:6px 16px;cursor:pointer;font:inherit;font-size:14px}
+.tab.on{background:var(--acc);color:#04121a;border-color:var(--acc);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;padding-bottom:40px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:.2s;animation:up .35s ease both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.c:hover{border-color:var(--acc);transform:translateY(-3px);box-shadow:0 8px 30px rgba(46,196,241,.12)}
+.top{display:flex;gap:12px;align-items:center}
+.lg{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;letter-spacing:.5px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 4px 14px rgba(0,0,0,.25);text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.c h4{margin:0;font-size:16px;line-height:1.4}
+.c small{color:var(--mute);font-size:13px;direction:ltr;display:block;text-align:right}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:2px 10px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--acc2)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:6px;font-size:13px}
+.row span{color:var(--mute);direction:ltr}
+.go{color:var(--acc);font-weight:600;font-size:14px}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:50px 0}
+.note{background:var(--card2);border:1px dashed var(--line);border-radius:14px;padding:12px 16px;color:var(--mute);font-size:13px;margin-bottom:40px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><span class="logo">✈ دليل الطيران</span><span class="sp"></span><button class="tg" id="th" type="button" aria-label="تبديل الثيم">🌓</button></div></nav>
+<header class="hero"><div class="wrap">
+<h1>كل شركات الطيران في <span>الشرق الأوسط</span></h1>
+<p>مواقع شركات الطيران الرسمية في مكان واحد. اكتب اسم الشركة أو الكود أو الدولة واضغط بحث.</p>
+<div class="sb"><input id="q" type="search" placeholder="ابحث: الخطوط السعودية، Emirates، EK، مصر…" autocomplete="off"><button id="go" type="button">بحث</button></div>
+<div class="stat"><span class="chip">عدد الشركات: <b id="n">0</b></span><span class="chip">الدول: <b id="cn">0</b></span></div>
+</div></header>
+<main class="wrap">
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="g"></div>
+<div class="note">ملاحظة: اللوجو هنا شارة بكود الشركة (IATA) بلون هويتها، لأن الصفحة المنشورة ما تقدرش تحمّل صور من مواقع خارجية. راجع الروابط قبل ما تعتمد عليها مع العملاء.</div>
+</main>
+<script>
+const D=`الخطوط السعودية|Saudia|SV|السعودية|saudia.com|#0b7a3e
+طيران ناس|flynas|XY|السعودية|flynas.com|#6e2a8f
+طيران أديل|flyadeal|F3|السعودية|flyadeal.com|#00a3a1
+طيران الرياض|Riyadh Air|RX|السعودية|riyadhair.com|#3b2a6b
+طيران الإمارات|Emirates|EK|الإمارات|emirates.com|#d71921
+الاتحاد للطيران|Etihad Airways|EY|الإمارات|etihad.com|#a8864a
+فلاي دبي|flydubai|FZ|الإمارات|flydubai.com|#e03a2e
+العربية للطيران|Air Arabia|G9|الإمارات|airarabia.com|#d9232d
+القطرية|Qatar Airways|QR|قطر|qatarairways.com|#5c0632
+الخطوط الكويتية|Kuwait Airways|KU|الكويت|kuwaitairways.com|#0a5c9e
+طيران الجزيرة|Jazeera Airways|J9|الكويت|jazeeraairways.com|#f59e0b
+طيران الخليج|Gulf Air|GF|البحرين|gulfair.com|#a4342b
+الطيران العُماني|Oman Air|WY|عُمان|omanair.com|#c8102e
+طيران السلام|SalamAir|OV|عُمان|salamair.com|#7ab51d
+مصر للطيران|EgyptAir|MS|مصر|egyptair.com|#1a3c8f
+إير كايرو|Air Cairo|SM|مصر|aircairo.com|#e85d04
+نايل إير|Nile Air|NP|مصر|nileair.com|#0e7490
+طيران نسمة|Nesma Airlines|NE|مصر|nesmaairlines.com|#0284c7
+الملكية الأردنية|Royal Jordanian|RJ|الأردن|rj.com|#9b1c31
+طيران الشرق الأوسط|Middle East Airlines|ME|لبنان|mea.com.lb|#0a7a4a
+الخطوط الجوية العراقية|Iraqi Airways|IA|العراق|iraqiairways.com.iq|#166534
+فلاي بغداد|Fly Baghdad|IF|العراق|flybaghdad.net|#0369a1
+إيران إير|Iran Air|IR|إيران|iranair.com|#0f766e
+ماهان إير|Mahan Air|W5|إيران|mahan.aero|#b91c1c
+الخطوط السورية|Syrian Air|RB|سوريا|syriaair.sy|#374151
+شام وينغز|Cham Wings|6Q|سوريا|chamwings.com|#7c3aed
+اليمنية|Yemenia|IY|اليمن|yemenia.com|#b45309
+الأفريقية للطيران|Afriqiyah Airways|8U|ليبيا|afriqiyah.aero|#047857
+العال|El Al|LY|إسرائيل|elal.com|#1e40af
+إسرائير|Israir|6H|إسرائيل|israir.co.il|#ea580c
+أركيا|Arkia|IZ|إسرائيل|arkia.com|#0891b2
+الخطوط التركية|Turkish Airlines|TK|تركيا|turkishairlines.com|#c8102e
+بيغاسوس|Pegasus Airlines|PC|تركيا|flypgs.com|#f5a300
+إيجيت|AJet|VF|تركيا|ajet.com|#e11d48
+صن إكسبرس|SunExpress|XQ|تركيا|sunexpress.com|#f59e0b
+طيران قبرص|Cyprus Airways|CY|قبرص|cyprusairways.com|#ea580c
+لوفتهانزا|Lufthansa|LH|عالمية|lufthansa.com|#05164d
+بريتish إيرويز|British Airways|BA|عالمية|britishairways.com|#075aaa
+الخطوط الفرنسية|Air France|AF|عالمية|airfrance.com|#002157
+كي إل إم|KLM|KL|عالمية|klm.com|#00a1de
+سويس|Swiss|LX|عالمية|swiss.com|#d52b1e
+الإثيوبية|Ethiopian Airlines|ET|عالمية|ethiopianairlines.com|#0b6b3a
+الباكستانية|PIA|PK|عالمية|piac.com.pk|#047857
+إير إنديا|Air India|AI|عالمية|airindia.com|#b3282d
+إنديجو|IndiGo|6E|عالمية|goindigo.in|#3730a3
+إير إنديا إكسبرس|Air India Express|IX|عالمية|airindiaexpress.com|#dc2626
+السنغافورية|Singapore Airlines|SQ|عالمية|singaporeair.com|#1d3a6e
+الماليزية|Malaysia Airlines|MH|عالمية|malaysiaairlines.com|#1e3a8a
+الفلبينية|Philippine Airlines|PR|عالمية|philippineairlines.com|#1d4ed8
+التايلاندية|Thai Airways|TG|عالمية|thaiairways.com|#6d28d9
+كاثي باسيفيك|Cathay Pacific|CX|عالمية|cathaypacific.com|#00655b
+بيمان بنغلاديش|Biman Bangladesh|BG|عالمية|biman-airlines.com|#b91c1c
+سريلانكان|SriLankan Airlines|UL|عالمية|srilankan.com|#1e3a8a`.trim().split("\n").map(l=>{const[a,e,c,k,u,col]=l.split("|");return{a,e,c,k,u,col}});
+D.find(x=>x.c==="BA").a="الخطوط البريطانية";
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().replace(/[\u064B-\u065F\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/[ًٌٍ]/g,"");
+const ks=["الكل",...new Set(D.map(x=>x.k))];
+let cur="الكل";
+function tabs(){$("tabs").innerHTML=ks.map(k=>`<button class="tab${k===cur?" on":""}" type="button" data-k="${k}">${k}</button>`).join("")}
+function render(){
+ const q=norm($("q").value.trim());
+ const r=D.filter(x=>(cur==="الكل"||x.k===cur)&&(!q||norm([x.a,x.e,x.c,x.k,x.u].join(" ")).includes(q)));
+ $("n").textContent=r.length;$("cn").textContent=new Set(r.map(x=>x.k)).size;
+ $("g").innerHTML=r.length?r.map((x,i)=>`<a class="c" style="animation-delay:${Math.min(i,12)*30}ms" href="https://${x.u}" target="_blank" rel="noopener noreferrer"><div class="top"><div class="lg" style="background:linear-gradient(135deg,${x.col},color-mix(in srgb,${x.col} 60%,#000))">${x.c}</div><div><h4>${x.a}</h4><small>${x.e}</small></div></div><div class="tags"><span class="tag">${x.k}</span><span class="tag">${x.c}</span></div><div class="row"><span>${x.u}</span><b class="go">زيارة الموقع ↗</b></div></a>`).join(""):`<div class="empty">ما فيش نتائج للبحث ده 🔎</div>`;
+}
+$("tabs").onclick=e=>{const b=e.target.closest(".tab");if(!b)return;cur=b.dataset.k;tabs();render()};
+$("q").oninput=render;$("go").onclick=()=>{render();$("g").scrollIntoView({behavior:"smooth",block:"start"})};
+$("q").onkeydown=e=>{if(e.key==="Enter")$("go").click()};
+$("th").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":!matchMedia("(prefers-color-scheme:light)").matches;r.dataset.theme=d?"light":"dark"};
+tabs();render();
+</script>
+</body>
+</html>
